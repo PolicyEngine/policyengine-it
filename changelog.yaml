@@ -124,3 +124,8 @@
     - Publish to PyPI with trusted publishing (OIDC) from the pypi environment instead
       of a stored API token.
   date: 2026-10-12 20:10:50
+- bump: minor
+  changes:
+    changed:
+    - Require Python 3.11 or later.
+  date: 2026-12-08 03:28:12

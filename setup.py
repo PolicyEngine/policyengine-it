@@ -44,7 +44,7 @@ dev_requirements = [
 
 setup(
     name="policyengine-italy",
-    version="0.16.3",
+    version="0.17.0",
     author="PolicyEngine",
     author_email="hello@policyengine.org",
     classifiers=[
